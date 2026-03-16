@@ -1,0 +1,117 @@
+{
+  "note": "Execution floor is 15-20% at all levels per Flex IC culture. Numbers represent % of total meeting time expected per category.",
+  "ladders": {
+    "Talent Development & Performance": {
+      "4": { "execution": 50, "learning": 15, "collaboration": 15, "strategy": 15, "leadership": 5 },
+      "5": { "execution": 35, "learning": 10, "collaboration": 20, "strategy": 25, "leadership": 10 },
+      "6": { "execution": 25, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 20 },
+      "7": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 25 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 }
+    },
+    "People Operations": {
+      "1": { "execution": 70, "learning": 20, "collaboration": 5,  "strategy": 5,  "leadership": 0  },
+      "2": { "execution": 60, "learning": 20, "collaboration": 10, "strategy": 5,  "leadership": 5  },
+      "3": { "execution": 50, "learning": 15, "collaboration": 20, "strategy": 10, "leadership": 5  },
+      "4": { "execution": 40, "learning": 10, "collaboration": 25, "strategy": 15, "leadership": 10 },
+      "5": { "execution": 30, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 20 },
+      "6": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 30 },
+      "7": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 35 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 35 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 15, "strategy": 30, "leadership": 35 }
+    },
+    "Talent Acquisition": {
+      "1": { "execution": 65, "learning": 20, "collaboration": 5,  "strategy": 5,  "leadership": 5  },
+      "2": { "execution": 60, "learning": 15, "collaboration": 15, "strategy": 5,  "leadership": 5  },
+      "3": { "execution": 50, "learning": 15, "collaboration": 20, "strategy": 10, "leadership": 5  },
+      "4": { "execution": 40, "learning": 10, "collaboration": 25, "strategy": 15, "leadership": 10 },
+      "5": { "execution": 30, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 20 },
+      "6": { "execution": 20, "learning": 5,  "collaboration": 30, "strategy": 20, "leadership": 25 },
+      "7": { "execution": 15, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 30 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 35 }
+    },
+    "People Analytics": {
+      "4": { "execution": 50, "learning": 15, "collaboration": 15, "strategy": 15, "leadership": 5  },
+      "5": { "execution": 35, "learning": 10, "collaboration": 20, "strategy": 25, "leadership": 10 },
+      "6": { "execution": 25, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 20 }
+    },
+    "Engineering": {
+      "2": { "execution": 65, "learning": 20, "collaboration": 5,  "strategy": 5,  "leadership": 5  },
+      "3": { "execution": 55, "learning": 15, "collaboration": 15, "strategy": 10, "leadership": 5  },
+      "4": { "execution": 45, "learning": 10, "collaboration": 20, "strategy": 15, "leadership": 10 },
+      "5": { "execution": 35, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 15 },
+      "6": { "execution": 25, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 20 },
+      "7": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 25 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 }
+    },
+    "Machine Learning": {
+      "4": { "execution": 55, "learning": 15, "collaboration": 10, "strategy": 15, "leadership": 5  },
+      "5": { "execution": 45, "learning": 10, "collaboration": 15, "strategy": 20, "leadership": 10 },
+      "6": { "execution": 35, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 15 },
+      "7": { "execution": 25, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 25 },
+      "8": { "execution": 20, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 30 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "10": { "execution": 15, "learning": 5, "collaboration": 15, "strategy": 30, "leadership": 35 }
+    },
+    "Product Management": {
+      "4": { "execution": 55, "learning": 15, "collaboration": 15, "strategy": 10, "leadership": 5  },
+      "5": { "execution": 45, "learning": 10, "collaboration": 20, "strategy": 20, "leadership": 5  },
+      "6": { "execution": 35, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 10 },
+      "7": { "execution": 25, "learning": 5,  "collaboration": 25, "strategy": 30, "leadership": 15 },
+      "8": { "execution": 20, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 25 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 }
+    },
+    "Product Design": {
+      "4": { "execution": 55, "learning": 15, "collaboration": 15, "strategy": 10, "leadership": 5  },
+      "5": { "execution": 45, "learning": 10, "collaboration": 20, "strategy": 15, "leadership": 10 },
+      "6": { "execution": 35, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 15 },
+      "7": { "execution": 25, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 20 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 15, "strategy": 30, "leadership": 35 }
+    },
+    "Finance": {
+      "3": { "execution": 60, "learning": 15, "collaboration": 10, "strategy": 10, "leadership": 5  },
+      "4": { "execution": 50, "learning": 10, "collaboration": 20, "strategy": 15, "leadership": 5  },
+      "5": { "execution": 40, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 10 },
+      "6": { "execution": 30, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 15 },
+      "7": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 25 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "10": { "execution": 15, "learning": 5, "collaboration": 15, "strategy": 30, "leadership": 35 }
+    },
+    "Customer Success": {
+      "3": { "execution": 60, "learning": 20, "collaboration": 10, "strategy": 5,  "leadership": 5  },
+      "4": { "execution": 50, "learning": 15, "collaboration": 20, "strategy": 10, "leadership": 5  },
+      "5": { "execution": 40, "learning": 10, "collaboration": 25, "strategy": 15, "leadership": 10 },
+      "6": { "execution": 30, "learning": 5,  "collaboration": 30, "strategy": 15, "leadership": 20 },
+      "7": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 30 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 35 }
+    },
+    "BD & Strategic Partnerships": {
+      "5": { "execution": 40, "learning": 10, "collaboration": 25, "strategy": 20, "leadership": 5  },
+      "6": { "execution": 30, "learning": 5,  "collaboration": 30, "strategy": 25, "leadership": 10 },
+      "7": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 30, "leadership": 20 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 35, "leadership": 25 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 15, "strategy": 35, "leadership": 30 }
+    },
+    "Risk Decision Scientist": {
+      "3": { "execution": 60, "learning": 15, "collaboration": 10, "strategy": 10, "leadership": 5  },
+      "4": { "execution": 45, "learning": 10, "collaboration": 15, "strategy": 25, "leadership": 5  },
+      "5": { "execution": 35, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 10 },
+      "6": { "execution": 25, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 20 },
+      "7": { "execution": 20, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 25 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 30, "leadership": 30 },
+      "9": { "execution": 15, "learning": 5,  "collaboration": 15, "strategy": 35, "leadership": 30 }
+    },
+    "Risk Operations": {
+      "2": { "execution": 65, "learning": 20, "collaboration": 5,  "strategy": 5,  "leadership": 5  },
+      "3": { "execution": 55, "learning": 15, "collaboration": 15, "strategy": 10, "leadership": 5  },
+      "4": { "execution": 45, "learning": 10, "collaboration": 20, "strategy": 15, "leadership": 10 },
+      "5": { "execution": 30, "learning": 5,  "collaboration": 25, "strategy": 20, "leadership": 20 },
+      "6": { "execution": 20, "learning": 5,  "collaboration": 25, "strategy": 25, "leadership": 25 },
+      "7": { "execution": 15, "learning": 5,  "collaboration": 20, "strategy": 25, "leadership": 35 },
+      "8": { "execution": 15, "learning": 5,  "collaboration": 15, "strategy": 30, "leadership": 35 }
+    }
+  }
+}
